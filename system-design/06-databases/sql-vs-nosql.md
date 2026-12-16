@@ -2,12 +2,6 @@
 
 > SQL databases store tables with strict rules and joins. NoSQL databases trade some of those rules for flexibility and easy scaling.
 
-## In plain words
-
-**SQL** (Postgres, MySQL) keeps data in tables with a fixed schema, links tables with joins, and protects money-like data with transactions. **NoSQL** comes in several kinds (documents, key-value, wide-column, graph). It's flexible and spreads across many machines easily, but joins and strict transactions are weaker.
-
-## Picture
-
 ```mermaid
 flowchart TB
   DB[Which database?] --> Q1{Need joins, strict<br/>consistency, money?}
@@ -18,8 +12,6 @@ flowchart TB
   Q2 -- "huge write volume, time series" --> WC[Wide-column: Cassandra]
   Q2 -- "relationships are the point" --> G[Graph: Neo4j]
 ```
-
-## Key points
 
 | | SQL | NoSQL |
 |---|---|---|

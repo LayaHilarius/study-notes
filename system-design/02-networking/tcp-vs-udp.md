@@ -2,12 +2,6 @@
 
 > TCP is a careful courier that guarantees delivery in order. UDP throws packets fast and doesn't check.
 
-## In plain words
-
-Data travels in small **packets**. **TCP** first shakes hands with the other side, numbers every packet, resends any that get lost and puts them back in order. **UDP** just sends. It is faster, but packets can be lost or arrive out of order.
-
-## Picture
-
 ```mermaid
 sequenceDiagram
   participant C as Client
@@ -20,8 +14,6 @@ sequenceDiagram
   Note over C,S: UDP: no handshake
   C-->>S: data, data, data (no guarantees)
 ```
-
-## Key points
 
 | | TCP | UDP |
 |---|---|---|

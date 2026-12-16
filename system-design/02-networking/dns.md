@@ -2,12 +2,6 @@
 
 > DNS is the internet's phone book: it turns names like google.com into IP addresses.
 
-## In plain words
-
-People remember names; computers need IP addresses. When you type a website name, your device asks DNS servers for its IP. The answer is cached for a while (the **TTL**), so the next lookup is instant.
-
-## Picture
-
 ```mermaid
 sequenceDiagram
   participant B as Browser
@@ -25,13 +19,10 @@ sequenceDiagram
   R->>B: 13.235.x.x
 ```
 
-## Key points
-
 - Answers are cached at many levels: browser, operating system, resolver.
 - **TTL** (time to live) decides how long the cache keeps an answer.
 - Record types: **A** (name to IPv4), **AAAA** (IPv6), **CNAME** (name to another name), **MX** (mail).
 - DNS can do simple load balancing by returning different IPs to different users.
-- **GeoDNS** returns the server closest to the user.
 
 ## Flashcards
 

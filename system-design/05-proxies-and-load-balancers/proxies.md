@@ -2,12 +2,6 @@
 
 > A proxy is a middleman. A forward proxy acts for the client; a reverse proxy acts for the server.
 
-## In plain words
-
-A **forward proxy** sits in front of users: the office network sends your traffic through it, and websites see the proxy, not you. A **reverse proxy** sits in front of servers: users talk to it, and it passes requests to the right server behind it. Nginx is the classic reverse proxy.
-
-## Picture
-
 ```mermaid
 flowchart LR
   subgraph Forward proxy
@@ -19,14 +13,8 @@ flowchart LR
   end
 ```
 
-## Key points
-
 - **Forward proxy:** hides clients, filters sites, caches for a company network. VPNs are similar.
 - **Reverse proxy:** hides servers, and adds:
-  - SSL/TLS termination (handles HTTPS so servers don't have to)
-  - load balancing
-  - caching and compression
-  - rate limiting and a security filter (WAF)
 - An **API gateway** is a reverse proxy with extra API features: auth, rate limits, routing to microservices.
 
 ## Flashcards

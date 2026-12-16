@@ -2,12 +2,6 @@
 
 > A good API is predictable: same naming, same errors, safe to retry.
 
-## In plain words
-
-In interviews you'll often sketch 3-5 endpoints. Keep them simple, consistent and safe.
-
-## Picture
-
 ```mermaid
 flowchart TB
   A[Pick the resources<br/>users, links, tickets] --> B[Write endpoints<br/>POST /links, GET /links/:code]
@@ -15,16 +9,10 @@ flowchart TB
   C --> D[Add safety<br/>auth, rate limits, idempotency]
 ```
 
-## Key points
-
 - Start from the **core user actions** in the requirements; one endpoint per action.
 - Use **consistent errors**: `{ "error": { "code": "card_declined", "message": "..." } }`.
 - Never trust the client with things like **user ID or price**; take the user from the auth token and the price from the server.
 - **Authentication** (who are you: tokens, sessions) vs **authorization** (what you may do).
-- Add **rate limiting** for public endpoints.
-- Use **pagination** for any list.
-- Long jobs: return `202 Accepted` with a job ID, then let the client poll or get a webhook.
-- **Webhooks:** the server calls *your* URL when something happens (payment succeeded). Sign them so the receiver can verify them.
 
 ## Flashcards
 

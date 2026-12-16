@@ -2,12 +2,6 @@
 
 > Normal HTTP only lets the client ask. WebSockets keep a line open so the server can push updates any time.
 
-## In plain words
-
-For live things (chat, live prices, "payment succeeded" screens), the client needs updates without asking again and again. There are four common ways.
-
-## Picture
-
 ```mermaid
 flowchart TB
   A["Polling<br/>client asks every few seconds"] --> X[Simple, wasteful]
@@ -15,8 +9,6 @@ flowchart TB
   C["Server-Sent Events (SSE)<br/>one-way stream server → client"] --> Z[Great for feeds, notifications]
   D["WebSocket<br/>two-way open connection"] --> W[Chat, games, live trading]
 ```
-
-## Key points
 
 | Method | Direction | Good for |
 |---|---|---|
@@ -29,10 +21,6 @@ flowchart TB
 - Open connections use server memory, so many WebSockets need special scaling (sticky sessions or a pub/sub layer like Redis).
 - **WebRTC:** peer-to-peer audio and video calls, straight between browsers.
 - **MQTT:** a tiny publish/subscribe protocol for IoT devices on weak networks (sensors, smart meters).
-
-## Example
-
-A checkout page waiting for a UPI payment can poll `/status` every 2 seconds (simple) or listen over SSE/WebSocket for "paid" (instant, fewer requests).
 
 ## Flashcards
 
