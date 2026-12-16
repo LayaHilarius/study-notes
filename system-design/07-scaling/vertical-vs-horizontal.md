@@ -2,12 +2,6 @@
 
 > Vertical means a bigger machine. Horizontal means more machines.
 
-## In plain words
-
-When your app gets slow under load, you can **scale up** (more CPU and RAM on the same server) or **scale out** (add more servers behind a load balancer).
-
-## Picture
-
 ```mermaid
 flowchart LR
   subgraph Vertical
@@ -19,8 +13,6 @@ flowchart LR
     LB --> C[Server]
   end
 ```
-
-## Key points
 
 | | Vertical | Horizontal |
 |---|---|---|

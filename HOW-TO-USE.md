@@ -2,17 +2,13 @@
 
 ## Page shape
 
-Every page follows the same shape, so it is easy to skim:
+Pages are **short revision notes**, not lessons: the video teaches, the page helps you remember.
 
 ```
 # Topic name
 > One-line idea
-
-## In plain words      short explanation, no jargon
-## Picture             a diagram (GitHub draws ```mermaid blocks automatically)
-## Key points          5-8 bullets
-## Example             a real app, ideally payments
-## Trade-offs          when to use it, when not to
+(one diagram)
+- 3-4 key points, one line each
 ## Flashcards          Q: / A: pairs
 ```
 

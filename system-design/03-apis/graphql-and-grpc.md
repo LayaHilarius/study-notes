@@ -2,12 +2,6 @@
 
 > GraphQL lets the client ask for exactly the fields it wants. gRPC is a very fast way for servers to call each other.
 
-## In plain words
-
-**GraphQL** has one endpoint. The client sends a query describing the shape of the data it wants and gets exactly that back: no extra fields, no second request. **gRPC** sends small binary messages (Protocol Buffers) over HTTP/2, so it is fast and strictly typed. It is mostly used between backend services.
-
-## Picture
-
 ```mermaid
 flowchart LR
   subgraph REST
@@ -20,8 +14,6 @@ flowchart LR
     S1[Payment service] -- "binary, HTTP/2" --> S2[Fraud service]
   end
 ```
-
-## Key points
 
 | | REST | GraphQL | gRPC |
 |---|---|---|---|

@@ -2,19 +2,11 @@
 
 > Availability is the share of time your system works. SLOs are your targets for it; SLAs are the promises you pay for if you miss.
 
-## In plain words
-
-"Three nines" (99.9%) sounds great, but it still allows almost 9 hours down a year. Teams set targets for things like uptime and speed, and measure them.
-
-## Picture
-
 ```mermaid
 flowchart LR
   SLI["SLI: what you measure<br/>e.g. % requests < 300 ms"] --> SLO["SLO: your target<br/>99.9% of requests < 300 ms"]
   SLO --> SLA["SLA: contract with customers<br/>miss it → refund / credits"]
 ```
-
-## Key points
 
 | Availability | Downtime per year |
 |---|---|

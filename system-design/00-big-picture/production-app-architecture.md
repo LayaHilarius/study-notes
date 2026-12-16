@@ -2,12 +2,6 @@
 
 > A real app is more than code on a server: it needs a safe way to ship changes, and a way to see when things break.
 
-## In plain words
-
-Developers push code. A **CI/CD pipeline** tests it and ships it to servers automatically. Users reach those servers through a **load balancer**. **Logging and monitoring** watch everything and **alert** the on-call engineer when something goes wrong.
-
-## Picture
-
 ```mermaid
 flowchart LR
   Dev[Developer pushes code] --> CI[CI: build + run tests]
@@ -23,19 +17,10 @@ flowchart LR
   M --> A[Alerts → on-call engineer]
 ```
 
-## Key points
-
 - **CI (continuous integration):** every push is built and tested automatically (GitHub Actions, Jenkins), so bugs are caught early.
 - **CD (continuous delivery / deployment):** tested code is shipped to servers automatically, often to a few servers first (**canary**) before everyone.
-- **Load balancer:** spreads users across servers (see [load balancers](../05-proxies-and-load-balancers/load-balancers.md)).
+- **Monitoring + alerting:** dashboards of error rate and latency; someone gets paged when a number crosses a line.
 - **Logging:** each server writes what happened ("payment 123 failed: timeout"). Logs are collected in one place so you can search them.
-- **Monitoring:** numbers over time, like error rate, latency and CPU, shown on dashboards (Grafana, Datadog).
-- **Alerting:** when a number crosses a line (error rate above 2%), someone gets paged.
-- **Debugging flow:** an alert fires → check the dashboards → search the logs → fix → ship through CI/CD again.
-
-## Example
-
-At Juspay, a release goes through tests, then to a few merchants, then to all. If the payment success rate drops on a dashboard, an alert fires and the team rolls back.
 
 ## Flashcards
 
