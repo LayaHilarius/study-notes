@@ -22,3 +22,12 @@ Every page is short (a 3-5 minute read), has a picture where one helps, and ends
 4. Cover the answers and test yourself on the flashcards.
 
 See [HOW-TO-USE.md](HOW-TO-USE.md) for how pages and flashcards are written.
+
+## The Zusammen app
+
+The app reads `dist/notes.json`, which is built from these Markdown files (diagrams become images, `Q:`/`A:` lines become flashcards). After changing notes, rebuild it:
+
+```
+cd tools && npm install && cd ..
+node tools/build.mjs
+```
